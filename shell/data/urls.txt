@@ -1,0 +1,3 @@
+http://example.com
+https://secure.example.com
+http://a.b

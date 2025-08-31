@@ -1,0 +1,32 @@
+# Python 問題（30問）
+
+- 01. 関数 `add(a,b)` を実装し、整数の和を返してください。
+- 02. `is_palindrome(s)` を実装（大文字小文字を無視）。
+- 03. `flatten(lst)` ネスト1段のリストを平坦化してください。
+- 04. `uniq(seq)` 順序を保った重複削除を実装。
+- 05. `read_jsonl(path)` で JSON Lines を list で返す。
+- 06. `top_k_words(text,k)` 単語頻度トップkを `(word,count)` のリストで返す。
+- 07. `parse_kv(lines)` `key=value` を dict に。
+- 08. `sum_file(path)` 各行整数の合計を返す。
+- 09. `sha256_file(path)` の16進ダイジェストを返す。
+- 10. `grep(pattern, lines)` 正規表現にマッチする行のリストを返す。
+- 11. `load_yaml(path)` を実装。
+- 12. `dump_json(obj, path)` を実装（UTF-8, ensure_ascii=False, indent=2）。
+- 13. `env_or_default(name, default)` を実装。
+- 14. `args_echo()` を実装（argparseで与えられた文字列をそのまま表示）。
+- 15. `json_logger()` を実装し、`{'level': 'INFO', 'msg': 'hello'}` を1行JSONで出力。
+- 16. `calc_stats(nums)` 平均・中央値・分散のタプルを返す。
+- 17. `tail(path, n)` 下からn行を返す。
+- 18. `head(path, n)` 上からn行を返す。
+- 19. `chunked(iterable, size)` を実装。
+- 20. `read_csv_col(path, idx)` CSVのidx列目だけ返す（0-based）。
+- 21. `merge_dicts(*dicts)` を実装（後勝ち）。
+- 22. `safe_int(s, default)` を実装（変換失敗で default）。
+- 23. `replace_http_to_https(lines)` 文字列リストの中の http:// を https:// に。
+- 24. `json_array_concat(paths, out)` 複数 JSON を配列で結合して out に保存。
+- 25. `top_n_files_by_size(dir, n)` を返す（pathlib.Pathのリスト）。
+- 26. `current_branch()` Gitブランチ名を返す（なければ 'NO_GIT'）。
+- 27. `sum_stdin()` 標準入力の数値合計を返す。
+- 28. `dedent_trim(s)` 複数行文字列の共通インデント除去し strip。
+- 29. `parse_args_config()` `--config path.yml` を受け yaml を dict で返す。
+- 30. `main()` で上記を組み合わせ、`python -m app --demo` で簡単デモ出力。

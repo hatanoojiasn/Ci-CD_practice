@@ -1,0 +1,3 @@
+a@x.com
+not-an-email
+foo.bar+dev@company.co.jp

@@ -1,0 +1,32 @@
+
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shell checks
+        run: |
+          chmod +x shell/check.sh
+          ./shell/check.sh
+      - name: Python setup
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Python deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r python/requirements.txt
+      - name: PyTest
+        run: pytest -q
+
+
+- name: Shell advanced checks
+  run: |
+    chmod +x shell/check_advanced.sh
+    ./shell/check_advanced.sh

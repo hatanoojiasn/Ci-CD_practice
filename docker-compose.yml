@@ -1,0 +1,7 @@
+
+services:
+  app:
+    build: .
+    command: pytest -q
+    volumes:
+      - .:/work
